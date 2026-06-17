@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project outputs (keep samples, ignore large generated files)
+outputs/*.png
+outputs/*.html
+outputs/*.json
+!outputs/.gitkeep
+
+# Data (keep sample, ignore scraped real data if added)
+data/*.json
+data/*.parquet
+!data/sample_jds.csv
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem
